@@ -1,3 +1,3 @@
-output "project_name" {
-  value = "DevOps Infrastructure"
+output "vpc_id" {
+  value = aws_vpc.main.id
 }
