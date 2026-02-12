@@ -1,4 +1,3 @@
-resource "aws_s3_bucket" "project_bucket" {
-  bucket = "devops-infra-bucket"
-  acl    = "private"
-}}
+resource "aws_vpc" "main" {
+  cidr_block = "10.0.0.0/16"
+}
